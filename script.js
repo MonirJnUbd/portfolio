@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const words = [
         "Operations Manager", 
         "Business Developer", 
-        "Agency Founder", 
+        "Team Supervisor", 
         "Strategic Thinker"
     ];
     let wordIndex = 0;
